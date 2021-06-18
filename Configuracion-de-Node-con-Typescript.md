@@ -108,24 +108,32 @@ bra el archivo `app.ts` con el editor de texto que prefiera y pegue el siguiente
 
 ```typescript
 import express from "express";
-import route from "./routes" 
+const app = express();
+const port = 3000;
 
-const app \= express();
-const port \= 3000;
-
-// routes
-app.use("/api/", route);
-
-app.listen(port, () \=> {
- console.log(\`server is listening on ${port}\`);
+// routes
+app.get("/", (req, res) => {
+  res.send("Hola Scorpion con Mate");
 });
+
+app.listen(port, () => {
+  console.log(`server is listening on ${port}`);
+});
+
 ```
 
 El código anterior crea Node Server que escucha las solicitudes sobre el puerto `3000`. Ejecute la aplicación usando el siguiente comando:
 
 ```bash
+npm i
+```
+
+y luego ...
+
+```bash
 npm start
 ```
+y chetooo
 
 ```bash
 Outputserver is listening on 3000
