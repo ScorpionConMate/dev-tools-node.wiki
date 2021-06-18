@@ -34,23 +34,23 @@ tsconfig.json
 
 ```json
 {
- "compilerOptions": {
- "module": "commonjs",
- "esModuleInterop": true,
- "target": "es6",
- "noImplicitAny": false,
- "moduleResolution": "node",
- "experimentalDecorators": true,
- "emitDecoratorMetadata": true,
- "resolveJsonModule": true,
- "sourceMap": true,
- "rootDir": "./",
- "outDir": "dist"
- },
- "include": \["src"\],
- "exclude": \["node\_modules", "dist"\],
- "types": \["node"\]
-}
+    "compilerOptions": {
+      "module": "commonjs",
+      "esModuleInterop": true,
+      "target": "es6",
+      "noImplicitAny": false,
+      "moduleResolution": "node",
+      "experimentalDecorators": true,
+      "emitDecoratorMetadata": true,
+      "resolveJsonModule": true,
+      "sourceMap": true,
+      "rootDir": "./",
+      "outDir": "dist"
+    },
+    "include": ["src"],
+    "exclude": ["node_modules", "dist"],
+    "types": ["node"]
+  }
 ```
 
 ## Paso 4: Actualizar el archivo `package.json`
