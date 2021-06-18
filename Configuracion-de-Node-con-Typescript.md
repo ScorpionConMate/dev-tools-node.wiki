@@ -59,25 +59,25 @@ Ahora que TypeScript y su linter están configurados, es el momento de crear un 
 
 ```json
 {
- "name": "nodet\_t",
- "version": "1.0.0",
- "description": "",
- "main": "dist/src/app.js",
- "scripts": {
- "start": "tsc && node dist/src/app.js",
- "test": "echo \\"Error: no test specified\\" && exit 1"
- },
- "keywords": \[\],
- "author": "",
- "license": "ISC",
- "devDependencies": {
- "@types/node": "^15.12.2",
- "typescript": "^4.3.4"
- },
- "dependencies": {
- "@types/express": "^4.17.12",
- "express": "^4.17.1"
- }
+  "name": "nodet_t",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/src/app.js",
+  "scripts": {
+    "start": "tsc && node dist/src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^15.12.2",
+    "typescript": "^4.3.4"
+  },
+  "dependencies": {
+    "@types/express": "^4.17.12",
+    "express": "^4.17.1"
+  }
 }
 ```
 
