@@ -104,7 +104,7 @@ En este momento, la estructura de la carpeta debería tener este aspecto:
 ├── tsconfig.json
 ```
 
-bra el archivo `app.ts` con el editor de texto que prefiera y pegue el siguiente fragmento de código:
+Abra el archivo `app.ts` con el editor de texto que prefiera y pegue el siguiente fragmento de código:
 
 ```typescript
 import express from "express";
